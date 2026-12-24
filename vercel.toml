@@ -1,0 +1,6 @@
+framework = "nextjs"
+buildCommand = "echo a69-MARK-pub"
+
+[services.a69svcpub]
+root = "web"
+framework = "nextjs"
